@@ -3,5 +3,7 @@
 ### This wiki is going to cover the following topics:
 * Project objective
 * Comprehensive parts list (BOM)
+* Tools needed for build
+* Build guide
 * Troubleshooting guide
-* List of python libraries used with explanation
+* Python libraries used + explanation
