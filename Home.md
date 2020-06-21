@@ -7,6 +7,6 @@ I had a ton of fun making this project and I hope you can learn something from m
 * Comprehensive parts list (BOM)
 * Tools needed for build
 * Build guide
+* Auto-Run on boot guide
 * Troubleshooting guide
 * Python libraries used + explanation
-* Other linux tools used
