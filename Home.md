@@ -9,3 +9,4 @@ I had a ton of fun making this project and I hope you can learn something from m
 * Build guide
 * Troubleshooting guide
 * Python libraries used + explanation
+* Other linux tools used
