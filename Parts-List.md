@@ -2,12 +2,12 @@
 * Raspberry Pi 4B 2GB
 * micro SD card 8GB+ 
 * Power cable
-* Aux speaker
+* Speakers
 * Laser module x2
 * Sensor module x2
 
 ### Suggested Parts:
-* Micro HDMI cable (for easier debugging)
+* Micro HDMI cable (for easier debugging and adding bluetooth)
 * Perma-Prototyping hat (for cable management and preserving GPIOs for future projects)
 * Raspberry Pi Case
 * Heatsinks
