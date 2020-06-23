@@ -9,11 +9,11 @@
 *Possible Causes:*
 * no power - First make sure the pi has power by checking the red LED on the pi itself. If it is off, try another outlet.
 * loose pihat - Make sure the permaproto board is firmly attached to the pi and not touching any bare metal
-* broken sensors - If the pi shows it has power but nothing is lighting up, it could possibly be a failed boot and a hardware failure of the sensor. If this is the case, simply replace the sensors with a new one and re calibrate. Just make sure the pi is still functional before going through that process.
+* broken sensors - If the pi shows it has power but nothing is lighting up, it could possibly be a failed boot and a hardware failure of the sensor. If this is the case, simply replace the sensors with a new one and re [calibrate](https://github.com/spacemuggle/BallotBoxPi/wiki/Build-Guide#calibrating-the-sensors). Just make sure the pi is still functional before going through that process.
 * fried pi - Chances are if there are no signs of life and you have checked everything else, the pi is dead. You can try plugging it into a monitor or SSH in to see if the pi is operating. For SSH help, lookup headless pi setup.
 
 ##### Everything turns on, but no sound is coming out
 *Possible Causes*
 * bad speaker connection - Make sure the aux cord is securely plugged into the pi. Next try checking another cord and another speaker.
 * sensor misaligned - Look at the laser and make sure the beam is contacting the sensor squarely.
-* sensor miscalibrated - There are two green LEDs on each sensor. When the laser is hitting the sensor properly and the sensor is working, only 1 LED is lit. When the beam is interrupted both LEDs are lit. If the state of LEDs is not changing when the beam is interrupted, you need to re calibrate the sensor.
+* sensor miscalibrated - There are two green LEDs on each sensor. When the laser is hitting the sensor properly and the sensor is working, only 1 LED is lit. When the beam is interrupted both LEDs are lit. If the state of LEDs is not changing when the beam is interrupted, you need to re [calibrate](https://github.com/spacemuggle/BallotBoxPi/wiki/Build-Guide#calibrating-the-sensors) the sensor.
