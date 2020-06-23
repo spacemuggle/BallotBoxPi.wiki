@@ -45,7 +45,7 @@ Connect to your raspberry pi either through SSH or with a monitor and keyboard. 
 
 `cd /home/pi/Coding/Projects` then `git clone https://github.com/spacemuggle/BallotBoxPi.git`
 
-If you use a different directory than I did you will need to edit the `Loc_dir` variable at the top of the file.
+If you use a different directory than I did you will need to edit the `Main_dir` variable at the top of the file.
 Now you can manually run the code with `python3 ballotboxpi.py` to make sure everything is working properly.
 
 ## Setting up auto-run
