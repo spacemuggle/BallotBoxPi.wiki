@@ -18,3 +18,6 @@
 * bad speaker connection - Make sure the aux cord is securely plugged into the pi. Next try checking another cord and another speaker.
 * sensor misaligned - Look at the laser and make sure the beam is contacting the sensor squarely.
 * sensor miscalibrated - There are two green LEDs on each sensor. When the laser is hitting the sensor properly and the sensor is working, only 1 LED is lit. When the beam is interrupted both LEDs are lit. If the state of LEDs is not changing when the beam is interrupted, you need to re [calibrate](https://github.com/spacemuggle/BallotBoxPi/wiki/Build-Guide#calibrating-the-sensors) the sensor.
+
+##### Other / Unexpected behavior
+For more detailed information, run the program directly from the command line using `python3 /home/pi/Coding/Projects/BallotBoxPi/ballotboxpi.py` or the full path of wherever you stored the program. You should see some helpful print statements that might point you in the right direction. There should also be a bbp_run.log file generated each time the program starts that you can look through for more information.
