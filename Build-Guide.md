@@ -37,7 +37,7 @@ For one laser, connect _Red_ to pin 11, and for the other laser connect _Red_ to
 ### Calibrating the sensors:
 If you did the wiring correctly, when you turn on the pi either one or two LED's on the sensor should light up. One of these lights indicates power and should always be on. The other light indicates the state of detection. On means it is detecting light, off means it is not. You want to make sure that it does not detect light when the lasers are off. 
 
-To adjust the sensitivity, turn the screw located on top of the sensor just past where they turn off. Once the code is installed you can easily readjust this if they do not detect the laser light.
+Before calibration, make sure the lasers are off and you are in an area without too much ambient light. To adjust the sensitivity, turn the screw located on top of the sensor just past where they turn off. Once the code is installed you can easily readjust this if they do not detect the laser light.
 
 ## Cloning the git repository
 
